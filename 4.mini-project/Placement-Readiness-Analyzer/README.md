@@ -81,7 +81,7 @@ These weights and thresholds are project design choices, not values supplied by 
 
    ```text
    GROQ_API_KEY=your_actual_key
-   GROQ_MODEL=llama-3.3-70b-versatile
+   GROQ_MODEL=openai/gpt-oss-20b
    ```
 
    Use a model currently available to your Groq account. Never commit `.env`.
@@ -100,7 +100,7 @@ The app reads `GROQ_API_KEY` and optionally `GROQ_MODEL` from environment variab
 
 ```toml
 GROQ_API_KEY = "your_actual_key"
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-20b"
 ```
 
 Do not put a real key in source code, GitHub, screenshots, or shared documents. If no key is configured, CSV analysis and scoring still work; the AI report button displays a clear error.
