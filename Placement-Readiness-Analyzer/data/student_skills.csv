@@ -1,0 +1,61 @@
+student_id,branch,cgpa,aptitude_score,coding_score,skills,target_role
+STU001,CIVIL,6.93,53,48,AutoCAD,Mechanical Design Engineer
+STU002,CIVIL,8.29,80,60,AutoCAD;GD&T;ANSYS;Engineering Drawing;SolidWorks;Communication,Mechanical Design Engineer
+STU003,CIVIL,6.61,72,78,GD&T;SolidWorks;ANSYS;Engineering Drawing;AutoCAD,Mechanical Design Engineer
+STU004,ECE,7.36,67,68,Microcontrollers;C,Embedded Engineer
+STU005,CSE,9.15,84,81,Statistics;Python;SQL;Power BI,Data Analyst
+STU006,MECH,8.94,50,64,AutoCAD;ANSYS,Mechanical Design Engineer
+STU007,CSE,6.8,62,44,React;JavaScript;HTML,Web Developer
+STU008,MECH,7.03,85,63,ANSYS;SolidWorks;Linux,Mechanical Design Engineer
+STU009,CIVIL,7.52,49,62,AutoCAD;SolidWorks;ANSYS,Mechanical Design Engineer
+STU010,MECH,8.44,54,68,SolidWorks;GD&T;ANSYS,Mechanical Design Engineer
+STU011,IT,9.79,53,98,DSA;SQL;Git;Java;Python,Software Developer
+STU012,CSE,9.01,72,43,Java,Software Developer
+STU013,EEE,8.04,62,78,Git;SQL;DSA;Python;Java,Software Developer
+STU014,CSE,8.9,77,48,CSS;React;HTML;Git,Web Developer
+STU015,CIVIL,6.61,94,35,ANSYS;SolidWorks;AutoCAD,Mechanical Design Engineer
+STU016,MECH,9.34,98,74,GD&T;AutoCAD;ANSYS,Mechanical Design Engineer
+STU017,IT,9.1,93,51,DSA;Python;Linux,Software Developer
+STU018,IT,9.53,93,60,Statistics;SQL;Power BI;Excel,Data Analyst
+STU019,CIVIL,7.72,60,63,GD&T;Engineering Drawing;SolidWorks,Mechanical Design Engineer
+STU020,CSE,8.24,45,44,Git,Web Developer
+STU021,CIVIL,9.27,49,65,SolidWorks;C,Mechanical Design Engineer
+STU022,ECE,9.35,81,95,DSA;Java,Software Developer
+STU023,IT,7.56,91,41,CSS;HTML;React;Git,Web Developer
+STU024,CIVIL,7.29,51,66,AutoCAD,Mechanical Design Engineer
+STU025,IT,9.32,49,91,Git;Java;DSA;Python;SQL,Software Developer
+STU026,MECH,8.05,45,46,AutoCAD,Mechanical Design Engineer
+STU027,IT,6.63,45,84,Git;DSA;Python;Java,Software Developer
+STU028,ECE,9.68,82,42,Git;DSA;Python;C++,Software Developer
+STU029,CIVIL,9.49,78,55,AutoCAD;ANSYS;Engineering Drawing,Mechanical Design Engineer
+STU030,CSE,8.57,60,86,SQL;C,Data Analyst
+STU031,CSE,7.59,82,75,Statistics;Python,Data Analyst
+STU032,ECE,7.14,65,44,C++;Microcontrollers;UART;Excel,Embedded Engineer
+STU033,CSE,9.35,60,82,Git;HTML;React;JavaScript;CSS;MATLAB,Web Developer
+STU034,ECE,8.11,87,48,UART;Microcontrollers;Embedded C;C,Embedded Engineer
+STU035,IT,6.59,63,61,HTML,Web Developer
+STU036,CIVIL,9.44,99,41,SolidWorks;Engineering Drawing;GD&T,Mechanical Design Engineer
+STU037,CSE,8.42,61,55,Excel;Python;Power BI;SQL,Data Analyst
+STU038,CIVIL,9.43,79,39,ANSYS;GD&T;Engineering Drawing;AutoCAD;Excel,Mechanical Design Engineer
+STU039,ECE,9.03,47,80,C++;C;UART;Microcontrollers,Embedded Engineer
+STU040,IT,9.36,71,54,Python;Excel,Data Analyst
+STU041,IT,8.97,71,66,Git;Python;MATLAB,Software Developer
+STU042,ECE,9.26,59,60,Embedded C,Embedded Engineer
+STU043,EEE,7.51,62,43,Java;DSA;Python,Software Developer
+STU044,ECE,6.15,83,90,Git;SQL;Python;DSA;Java;MATLAB,Software Developer
+STU045,ECE,8.69,45,60,DSA;Python;Java;Git,Software Developer
+STU046,ECE,8.52,52,73,SQL,Software Developer
+STU047,MECH,8.11,57,88,GD&T;Engineering Drawing;SolidWorks,Mechanical Design Engineer
+STU048,CIVIL,6.8,95,76,SolidWorks;Engineering Drawing;ANSYS;AutoCAD,Mechanical Design Engineer
+STU049,EEE,7.08,87,77,Java;Git;SQL;Python,Software Developer
+STU050,CSE,9.74,84,44,Java;DSA;Python;C++,Software Developer
+STU051,EEE,6.02,93,48,Java;Git;DSA;SQL;Python;Excel,Software Developer
+STU052,EEE,9.49,52,93,UART;Embedded C;C++,Embedded Engineer
+STU053,IT,8.83,75,92,Git;JavaScript;CSS;React;HTML,Web Developer
+STU054,ECE,6.29,63,65,UART;Embedded C;Microcontrollers;Linux,Embedded Engineer
+STU055,ECE,8.64,90,62,DSA;Python;Git;Linux,Software Developer
+STU056,CSE,7.48,94,37,JavaScript;React;CSS;HTML;Linux,Web Developer
+STU057,MECH,9.24,98,88,GD&T;AutoCAD;SolidWorks;Engineering Drawing,Mechanical Design Engineer
+STU058,MECH,6.11,66,86,ANSYS;SolidWorks;GD&T;AutoCAD;Engineering Drawing,Mechanical Design Engineer
+STU059,CIVIL,8.03,70,38,GD&T;SolidWorks,Mechanical Design Engineer
+STU060,CSE,7.24,74,76,SQL;Power BI;Python;Excel,Data Analyst
